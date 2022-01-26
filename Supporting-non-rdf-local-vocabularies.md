@@ -1,4 +1,5 @@
-There is quite an overhead in complexity required to support a full rdf vocabulary. [Nick- Can you summarise what that overhead is?]
+There is quite an overhead in complexity required to support a full rdf vocabulary. Specifically: someone who understands SKOS needs to write a Turtle file defining all the vocabulary terms, version-number it, commit to the `map-sse` repository and and deploy it on the vocabs domain. Then, the `se-open-data` codebase needs to be adapted to include this vocabulary, allowing the sausage machine to be modified to refer to it. Updates to this vocab need to be made carefully in a backward-compatible way, particularly when more than one project uses it.
+
 We often wish to support a vocabulary that is simple, is very local to an individual project where complex metadata is not required. It would be nice for our architecture to support this, for rapid, ?code free? addition of these vocabs.
 
 For example, the OBO project has started classifying initiatives it works with by how they relate to it. In a field called _Type of Relationships_ the following terms are supported:
