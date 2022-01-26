@@ -21,7 +21,7 @@ The simplest level of support for this, is to start allowing arbitrarily named f
 
 A slightly better solution would be to capture a little structure in the sea-maps's config file, essentially by limiting the range of the terms useable in the field, with an enumerated type say.
 
-This enumerated type would be made available when filling in field entries for the initiative. In the OBO case, this would be in the drop down for the options available when populating the _Type of Relationship_ field in the _Organisations Obo_ table in Airtable. This enum mapping would also need to be added to the config file for de-referencing when the sea-map loads the initiative data. This would make it possible for this field to be used nearly as flexibly withing the sea-map as the rdf defined vocabs. It would probably still break multilanguage support, (without a few more extensions,) but we are thinking that this is for very local vocabularies, so this issue may not arise.
+This enumerated type would be made available when filling in field entries for the initiative. In the OBO case, this would be in the drop down for the options available when populating the _Type of Relationship_ field in the _Organisations Obo_ table in Airtable. This enum mapping would also need to be added to the config file for de-referencing when the sea-map loads the initiative data. This would make it possible for this field to be used nearly as flexibly withing the sea-map as the rdf defined vocabs. It would probably still break multilanguage support, (without a few more extensions,) but we are thinking that this is for very local vocabularies, so this issue may not arise. (For enum field to support multiple languages, these would need to be configured in sea-map.)
 
 
  
