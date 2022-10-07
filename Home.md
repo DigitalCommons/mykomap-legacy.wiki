@@ -1,10 +1,22 @@
-_sea-map_ is the digital map and directory application produced by the [Solidarity Economy Association](https://solidarityeconomy.coop) for the use of the Solidarity Economy and Co-operative movements, to display data that has been published as _Linked Data_ about co-operatives and other solidarity economy projects and organisations.
+_Mykomap_ (formerly _sea-map_) is the primary repository for the _Mykomaps_ project. 
 
-The code for this project can be found:
+_Mykomaps_ map the solidarity and cooperative economy to increase visibility and opportunities for collaboration and collective changemaking. _Mykomaps_ provides the tech for two platforms:
 
-* in this repository [sea-map](https://github.com/SolidarityEconomyAssociation/sea-map) where the software for displaying the map and directory in a web browser resides;
-* in [open-data](https://github.com/SolidarityEconomyAssociation/open-data) where the code and data for building and publishing linked data sets resides;
-* and in [map-sse](https://github.com/SolidarityEconomyAssociation/map-sse) where code and documentation for the schemas we are using to publish the linked data resides;
+* _Communities Connect_: An online platform that helps regional communities connect, communicate and collaborate by gathering data about projects, organisations and initiatives in a given community or region.
+
+* _Cooperatives Connect_: An online platform that helps the cooperative movement connect, communicate and collaborate. It acts as an extensive directory of cooperatives that is accessible via the Internet at no cost, providing an easy way to locate and engage with fellow cooperatives on every continent. We are partnering with the ICA and DotCooperation to deliver this service.
+
+**IN TRANSITION**
+
+As well as the rename _Mykomap_, the repositories for this project are migrating from 
+
+https://github.com/SolidarityEconomyAssociation 
+
+to 
+
+https://github.com/DigitalCommons
+
+
 
 
 
