@@ -1,4 +1,4 @@
-_Mykomap_ (formerly _sea-map_) is the primary repository for the _Mykomaps_ project. 
+_Mykomap_ (formerly _sea-map_) is the primary repository for the _Mykomaps_ project, from the [Digital Commons Cooperative](https://digitalcommons.coop/). 
 
 _Mykomaps_ map the solidarity and cooperative economy to increase visibility and opportunities for collaboration and collective changemaking. _Mykomaps_ provides the tech for two platforms:
 
