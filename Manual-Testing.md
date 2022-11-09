@@ -1,6 +1,6 @@
 UNDER CONSTRUCTION
 
-Tests - sea-map tests
+Tests - mykomap tests
 
 Target browsers/operating systems
 
@@ -28,7 +28,7 @@ In the directory, manually scroll 'til you find "Cooperative Cercle Carr"
 
 Does the map pan to centre that co-op and display its details in a dialog.
 
-Click on the domain hyperlink. It should open a functionaing website. Return to sea-map using browser <-.
+Click on the domain hyperlink. It should open a functionaing website. Return to mykomap using browser <-.
 
 Open the search panel. Does it indicate that the search is restricted to Canada?
 
