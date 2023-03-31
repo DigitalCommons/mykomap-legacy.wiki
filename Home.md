@@ -6,18 +6,6 @@ _Mykomaps_ map the solidarity and cooperative economy to increase visibility and
 
 * _Cooperatives Connect_: An online platform that helps the cooperative movement connect, communicate and collaborate. It acts as an extensive directory of cooperatives that is accessible via the Internet at no cost, providing an easy way to locate and engage with fellow cooperatives on every continent. We are partnering with the ICA and DotCooperation to deliver this service.
 
-**IN TRANSITION**
-
-As well as the rename _Mykomap_, the repositories for this project are migrating from 
-
-https://github.com/SolidarityEconomyAssociation 
-
-to 
-
-https://github.com/DigitalCommons
-
-
-
 
 
 
